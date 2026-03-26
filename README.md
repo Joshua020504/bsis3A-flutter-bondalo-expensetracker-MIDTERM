@@ -1,16 +1,30 @@
-# expense_app
+# Expense Tracker App
 
-A new Flutter project.
+## Description
+This is a Flutter-based Expense Tracker application. It allows users to manage their daily expenses by adding, viewing, and organizing their spending.
 
-## Getting Started
+## Features
+- Add new expenses
+- View list of expenses
+- Simple and clean UI
+- Splash screen
+- Settings screen
 
-This project is a starting point for a Flutter application.
+## Setup Instructions
+1. Install Flutter SDK
+2. Clone this repository:
+   git clone https://github.com/Joshua020504/bsis3A-flutter-bondalo-expensetracker-MIDTERM.git
+3. Open the project in VS Code or Android Studio
+4. Run the following command:
+   flutter pub get
+5. Start the app:
+   flutter run
 
-A few resources to get you started if this is your first Flutter project:
+## Author
+Joshua Bondalo - BSIS 3A
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+# Member
+Agor, Daniel
+Bobis, Jan Nicolai
+Beguia, Jan Alain
+Navarrete, Francine Mae
